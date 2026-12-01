@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="165" viewBox="0 0 300 165" role="img" aria-label="Most used languages">
+<style>.h{font:600 18px 'Segoe UI',Ubuntu,sans-serif;fill:#F97316}.t{font:400 11px 'Segoe UI',Ubuntu,sans-serif;fill:#C9D1D9}</style>
+<rect width="300" height="165" rx="4.5" fill="#0D1117"/>
+<text x="25" y="35" class="h">Most Used Languages</text>
+<clipPath id="r"><rect x="25" y="55" width="250" height="8" rx="5"/></clipPath>
+<g clip-path="url(#r)"><rect x="25.00" y="55" width="139.69" height="8" fill="#3572A5"/><rect x="164.69" y="55" width="48.38" height="8" fill="#DA5B0B"/><rect x="213.07" y="55" width="39.64" height="8" fill="#3178C6"/><rect x="252.71" y="55" width="11.64" height="8" fill="#E34C26"/><rect x="264.35" y="55" width="6.30" height="8" fill="#663399"/><rect x="270.65" y="55" width="4.35" height="8" fill="#F1E05A"/></g>
+<circle cx="30" cy="81" r="5" fill="#3572A5"/><text x="40" y="85" class="t">Python 55.7%</text><circle cx="170" cy="81" r="5" fill="#DA5B0B"/><text x="180" y="85" class="t">Jupyter Notebook 19.3%</text><circle cx="30" cy="106" r="5" fill="#3178C6"/><text x="40" y="110" class="t">TypeScript 15.8%</text><circle cx="170" cy="106" r="5" fill="#E34C26"/><text x="180" y="110" class="t">HTML 4.6%</text><circle cx="30" cy="131" r="5" fill="#663399"/><text x="40" y="135" class="t">CSS 2.5%</text><circle cx="170" cy="131" r="5" fill="#F1E05A"/><text x="180" y="135" class="t">JavaScript 1.7%</text>
+</svg>
