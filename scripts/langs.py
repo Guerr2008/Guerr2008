@@ -8,8 +8,11 @@ import pathlib
 import subprocess
 
 DOCS = pathlib.Path.home() / "Documents"
-REPOS = ["kairios", "coach sportif", "RAG", "Nutrition", "fitness-watch", "FireDrone/produit",
-         "FireDrone/apprentissage", "atlantic-intelligence", "EM-Lyon/EcoBrand", "."]
+REPOS = ["kairios", "coach sportif", "RAG", "Nutrition", "fitness-watch", "atlantic-intelligence",
+         "EM-Lyon/EcoBrand", "."]
+# No commits in these: count the lines of the files as they are now.
+FOLDERS = ["FireDrone/produit", "FireDrone/apprentissage", "traque"]
+SKIP = {".git", ".venv", "venv", ".godot", "__pycache__", "node_modules", ".ipynb_checkpoints", "data"}
 AUTHOR = r"gudebruyne@yahoo.com\|Guerric\|guerricdebruyne"
 LANGS = {  # extension -> (language, GitHub linguist colour)
     "py": ("Python", "#3572A5"), "ipynb": ("Jupyter Notebook", "#DA5B0B"),
@@ -17,6 +20,7 @@ LANGS = {  # extension -> (language, GitHub linguist colour)
     "html": ("HTML", "#E34C26"), "css": ("CSS", "#663399"),
     "js": ("JavaScript", "#F1E05A"), "mjs": ("JavaScript", "#F1E05A"),
     "sql": ("SQL", "#E38C00"), "mq5": ("MQL5", "#4A76B8"), "sh": ("Shell", "#89E051"),
+    "gd": ("GDScript", "#355570"),
 }
 
 
@@ -34,6 +38,11 @@ def count():
                 lang = LANGS.get(parts[2].rsplit(".", 1)[-1].strip('}"'))
                 if lang:
                     lines[lang] += int(parts[0])
+    for folder in FOLDERS:
+        for f in (DOCS / folder).rglob("*"):
+            lang = LANGS.get(f.suffix[1:])
+            if lang and f.is_file() and not SKIP & set(f.relative_to(DOCS / folder).parts):
+                lines[lang] += sum(1 for _ in f.open(encoding="utf-8", errors="replace"))
     return lines
 
 
