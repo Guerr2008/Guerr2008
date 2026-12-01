@@ -8,10 +8,10 @@ import pathlib
 import subprocess
 
 DOCS = pathlib.Path.home() / "Documents"
-REPOS = ["kairios", "coach sportif", "RAG", "Nutrition", "fitness-watch", "atlantic-intelligence",
+REPOS = ["kairios", "coach sportif", "RAG", "Nutrition", "fitness-watch",
          "EM-Lyon/EcoBrand", "."]
 # No commits in these: count the lines of the files as they are now.
-FOLDERS = ["FireDrone/produit", "FireDrone/apprentissage", "traque"]
+FOLDERS = ["FireDrone/produit", "FireDrone/apprentissage", "traque", "atlantic-intelligence"]
 SKIP = {".git", ".venv", "venv", ".godot", "__pycache__", "node_modules", ".ipynb_checkpoints", "data"}
 AUTHOR = r"gudebruyne@yahoo.com\|Guerric\|guerricdebruyne"
 LANGS = {  # extension -> (language, GitHub linguist colour)
