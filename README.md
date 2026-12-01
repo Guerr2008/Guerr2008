@@ -93,6 +93,8 @@ Every building block written by hand first (autograd, CNNs, YOLO loss, U-Net), t
 <div align="center">
 
 <img height="170" src="https://github-stats-extended.vercel.app/api?username=Guerr2008&count_private=true&show_icons=true&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=F97316&icon_color=F97316&text_color=C9D1D9" alt="GitHub statistics" />
+<!-- shortcut: static card from my local git history (private repos), regenerate with scripts/langs.py -->
+<img height="170" src="./assets/top-langs.svg" alt="Most used programming languages" />
 <img height="170" src="https://streak-stats.demolab.com?user=Guerr2008&hide_border=true&background=0D1117&ring=F97316&fire=F97316&currStreakLabel=F97316&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=30363D" alt="Contribution streak" />
 
 </div>
