@@ -29,7 +29,7 @@ I work where **AI meets sport, nutrition and markets**: coaching agents for athl
 ### <a href="https://kairios.tech/"><img src="https://img.shields.io/badge/KAIRIOS-0F172A?style=for-the-badge" alt="Kairios" /></a> <a href="https://github.com/Kairios-Tech"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="Kairios GitHub" /></a>
 **Connected wearables and an AI coach for athletes**
 
-- **My role (Software & AI):** the intelligence layer of the platform — from the API to the app.
+- **My role (Software & AI):** the intelligence layer of the platform from the API to the app.
 - **AI coaching agent** on self-hosted LLMs: the model understands and writes, while code decides and checks every number, dose and citation before an athlete sees it.
 - **Sports-science RAG** over open-licensed research papers, in French and English.
 - **Meal photo → macros:** benchmarked vision models on Nutrition5k, then built a learned model (DINOv2 + CLIP features) that cut calorie error from **38 % to 20 %**.
