@@ -18,7 +18,7 @@
 
 ## About me
 
-I'm a **Data Science** student at **emlyon business school** and **École Centrale de Lyon**. My rule: understand a concept from first principles — derive the math, code it by hand in NumPy — then ship a clean production version of it.
+I'm a **Data Science** student at **emlyon business school** and **École Centrale de Lyon**. My rule: understand a concept from first principles derive the math, code it by hand in NumPy then ship a clean production version of it.
 
 I work where **AI meets sport, nutrition and markets**: coaching agents for athletes, computer vision on food and wildfire imagery, meal-planning optimization, and quantitative strategy research.
 
@@ -44,14 +44,14 @@ I work where **AI meets sport, nutrition and markets**: coaching agents for athl
 
 Every building block written by hand first (autograd, CNNs, YOLO loss, U-Net), then shipped as a clean **PyTorch** package: fire classification, smoke and flame **detection**, burned-area **segmentation**, and Grad-CAM / occlusion explanations so an alert says *why* it fired.
 
-- **My role:** software and AI — a partner builds the drone, electronics and radio link.
+- **My role:** software and AI a partner builds the drone, electronics and radio link.
 
 ---
 
 ### <img src="https://img.shields.io/badge/QUANT%20TRADING%20LAB-15803D?style=for-the-badge" alt="Quant Trading Lab" />
 **A research lab for systematic Forex strategies**
 
-- **My role:** strategy research — every idea becomes a written hypothesis, tested after costs and for statistical significance. Most get rejected, which is the point.
+- **My role:** strategy research every idea becomes a written hypothesis, tested after costs and for statistical significance. Most get rejected, which is the point.
 
 ---
 
