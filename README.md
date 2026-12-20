@@ -18,7 +18,7 @@
 
 ## About me
 
-I'm a **Data Science** student at **emlyon business school** and **École Centrale de Lyon**. My rule: understand a concept from first principles derive the math, code it by hand in NumPy then ship a clean production version of it.
+I'm a **Data Science** student at **Emlyon Business School** and **École Centrale de Lyon**. My rule: understand a concept from first principles derive the math, code it by hand in NumPy then ship a clean production version of it.
 
 I work where **AI meets sport, nutrition and markets**: coaching agents for athletes, computer vision on food and wildfire imagery, meal-planning optimization, and quantitative strategy research.
 
